@@ -28,7 +28,7 @@ const ScrollToTop = () => {
   return (
     <button
       onClick={scrollToTop}
-      className="fixed bottom-6 right-6 z- p-3 bg-blue-400 text-white rounded-full shadow-lg hover:bg-orange-400 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
+      className="fixed bottom-6 right-6 z- p-3 bg-blue-500 text-white rounded-full shadow-lg hover:bg-orange-400 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
       aria-label="Наверх"
     >
       <svg

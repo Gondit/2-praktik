@@ -45,13 +45,13 @@ export default function Home() {
     </Container>
     <div className="mt-[100px]">
         <div className="flex items-center justify-center">
-          <span className="text-[48px] uppercase font-semibold">Запись</span>
+          <span className="text-[40px] uppercase font-semibold lg:text-[48px]">Запись</span>
         </div>
         <Container className="flex-col flex gap-5 mt-[60px] lg:flex-row">
           <div className="">
             <Record/>
           </div>
-        <div className="bg-blue-400 rounded-xl mx-auto w-full">
+        <div className="bg-blue-500 rounded-xl mx-auto w-full">
           <div className="">
             <RegistrationForm/>
           </div>

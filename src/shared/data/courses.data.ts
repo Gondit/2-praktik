@@ -2,7 +2,7 @@ import { CoursesProps } from "@/components/courses";
 
 export const CoursesData: CoursesProps[] = [
     {
-        image: "/Group 5.png",
+        image: "/5.png",
         category: "Категория A",
         price1: 12000,
         price2: 900,
@@ -10,7 +10,7 @@ export const CoursesData: CoursesProps[] = [
         
     },
     {
-        image: "/Group 6.png",
+        image: "/6.png",
         category: "Категория B",
         price1: 20000,
         price2: 1000,
@@ -18,7 +18,7 @@ export const CoursesData: CoursesProps[] = [
         
     },
     {
-        image: "/Group 7.png",
+        image: "/7.png",
         category: "Категория C",
         price1: 17000,
         price2: 1500,

@@ -13,24 +13,25 @@ export interface CoursesProps{
 
 export const Courses: React.FC<CoursesProps> = ({image,category, price1, price2, description, }) => {
   return (
-    <div id="" className=" bg-blue-400 p-6 items-center flex flex-col rounded-3xl mt-[60px] gap-6">
+    <div id="" className=" bg-blue-500 p-6 items-center flex flex-col rounded-3xl mt-[60px] gap-6">
         <Image
         src={image}
         alt={category}
-        width={215}
-        height={215}
+        width={95}
+        height={95}
+        className="md:w-[145px] h-[145px] lg:w-[180px] h-[180px]"
         />
         <div className="">
-          <span className="text-white text-[32px]">{category}</span>
+          <span className="text-white text-[24px] lg:text-[32px]">{category}</span>
         </div>
         <div className="">
-          <span className="text-white text-[24px]">Цена за теорию - <span className="text-orange-400">{price1}р.</span></span>
+          <span className="text-white text-[20px] lg:text-[24px]">Цена за теорию - <span className="text-orange-400">{price1}р.</span></span>
         </div>
         <div className="">
-          <span className="text-white text-[24px]">Цена за практику - <span className="text-orange-400">{price2}р/ч.</span></span>
+          <span className="text-white text-[20px] lg:text-[24px]">Цена за практику - <span className="text-orange-400">{price2}р/ч.</span></span>
         </div>
-        <div className="">
-          <span className="text-white text-[24px]">{description}</span>
+        <div className="text-center">
+          <span className="text-white text-[20px] lg:text-[24px]">{description}</span>
         </div>
     </div>
   )

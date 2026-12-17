@@ -19,8 +19,8 @@ export default function RegistrationForm(){
     const [state, action] = useActionState(registerUser, initialState);
     return(
         <form action={action}
-        className="max-w-lg mx-auto p-6 bg-blue-400 rounded-lg space-y-2">
-        <h2 className="text-[32px] font-semibold text-center text-white uppercase">Онлайн регистрация</h2>
+        className="max-w-lg mx-auto p-6 bg-blue-500 rounded-lg space-y-2">
+        <h2 className="text-[20px] font-semibold text-center text-white uppercase">Онлайн регистрация</h2>
 
         {state.message &&(
             <div className={`p-3 rounded-md text-sm ${state.success ? "bg-green-100 text-green-700" : "bg-red-100 text-red-700"}`}>
@@ -58,6 +58,9 @@ export default function RegistrationForm(){
             )}
             </div>
             <SubmitButton/>
+            <div className="">
+                <p className="text-[10px] text-white md:text-[14px]">Нажимая на кнопку, вы соглашаетесь на обработку персональных данных</p>
+            </div>
         </form>
     );
 }

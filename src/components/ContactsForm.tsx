@@ -19,7 +19,7 @@ export default function ContactsForm(){
     const [state, action] = useActionState(registerUser, initialState);
     return(
         <form action={action}
-        className="max-w-lg mx-auto p-6 bg-blue-400 rounded-lg space-y-2 w-full mt-[20px]">
+        className="max-w-lg mx-auto p-6 bg-blue-500 rounded-lg space-y-2 w-full mt-[20px]">
 
         {state.message &&(
             <div className={`p-3 rounded-md text-sm ${state.success ? "bg-green-100 text-green-700" : "bg-red-100 text-red-700"}`}>
@@ -57,6 +57,9 @@ export default function ContactsForm(){
             )}
             </div>
             <SubmitButton/>
+            <div className="">
+                <p className="text-[10px] text-white md:text-[14px]">Нажимая на кнопку, вы соглашаетесь на обработку персональных данных</p>
+            </div>
         </form>
     );
 }

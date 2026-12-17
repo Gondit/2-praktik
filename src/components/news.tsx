@@ -25,7 +25,7 @@ export default function News() {
     return  (
     <div id="news" className="mt-[100px]">
         <div className="flex justify-center items-center">
-            <h2 className="uppercase text-[48px]  font-semibold">Новости</h2>
+            <h2 className="uppercase text-[40px]  font-semibold lg:text-[48px]">Новости</h2>
             
         </div>
         <Container className="mt-[60px]">
@@ -50,10 +50,10 @@ export default function News() {
                     alt="image"
                     width={935}
                     height={600}
-                    className="w-full h-[340px] object-cover"
+                    className="w-full h-[320px] object-cover"
                   />
-                  <div className="bg-blue-400 absolute right-20 bottom-6 py-5 px-7 rounded-xl">
-                    <span className="text-white text-[20px] text-center block leading-snug whitespace-pre-line">
+                  <div className="bg-blue-400 absolute right-10 bottom-6 py-5 px-7 rounded-xl md:right-20">
+                    <span className="text-white text-[16px] text-center block leading-snug whitespace-pre-line">
                       {slide.text}
                     </span>
                   </div>
@@ -98,15 +98,13 @@ export default function News() {
         </div>
 
         {/* блок «АКЦИИ» справа */}
-        <aside className="w-auto shrink-0 bg-[#3b82f6] text-white rounded-2xl p-6 flex flex-col text-center gap-5">
-          <h3 className="text-[30px] font-semibold tracking-wide uppercase mb-3 ">
+        <aside className="w-auto shrink-0 bg-blue-500 text-white rounded-2xl p-6 flex flex-col text-center gap-5">
+          <h3 className="text-[24px] font-semibold tracking-wide uppercase mb-3 md:text-[32px]">
             Акции
           </h3>
-          <p className="text-[24px] leading-snug ">
-            Приведи друга и получи скидку на обучение 10% <br />
-            Каждому 5 клиенту скидка в 15%<br />
-            По выходным скидка 5% <br />
-            По студенческому билету скидка 20% <br />
+          <p className="text-[20px] leading-snug md:text-[24px]">
+            Каждому 15 клиенту скидка в 5%<br />
+            По студенческому билету скидка 10% <br />
           </p>
           
         </aside>

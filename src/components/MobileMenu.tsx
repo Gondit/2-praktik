@@ -13,7 +13,7 @@ export default function MobileMenu() {
       {/* Кнопка-бургер: видна только на мобильных */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="lg:hidden z-50 p-2 text-gray-600 hover:text-blue-600 focus:outline-none"
+        className="lg:hidden z-50 p-2 text-orange-400 hover:text-blue-600 focus:outline-none"
         aria-label="Открыть меню"
         aria-expanded={isOpen}
       >
@@ -34,7 +34,7 @@ export default function MobileMenu() {
 
       {/* Выпадающая панель */}
       <div
-        className={`lg:hidden absolute z-40 top-16 left-0 w-full bg-blue-400 border-b shadow-lg transition-all duration-300 ease-out ${
+        className={`lg:hidden absolute z-40 top-16 left-0 w-full bg-blue-500 border-b shadow-lg transition-all duration-300 ease-out ${
           isOpen
             ? 'opacity-100 translate-y-0 pointer-events-auto'
             : 'opacity-0 -translate-y-2 pointer-events-none'

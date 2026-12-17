@@ -12,7 +12,7 @@ interface HeaderProps{
 
 export function Header({className, children}: HeaderProps) {
   return (
-    <header className={"py-5 w-full bg-blue-400 relative z-50" + className}>
+    <header className={"py-5 w-full bg-blue-500 relative z-50" + className}>
       <Container className="flex items-center justify-between gap-2 text-[15px]">
         <Logo/>
         {children}
