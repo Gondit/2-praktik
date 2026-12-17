@@ -14,9 +14,9 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 
 const slides = [
-  { id: 1, src: "/Rectangle 280.png", text: "Новый полигон" },
-  { id: 2, src: "/123.jpg", text: "Новый вид обучения" },
-  { id: 3, src: "/3.jpg", text: "Новый автопарк" },
+  { id: 1, src: "./Rectangle 280.png", text: "Новый полигон" },
+  { id: 2, src: "./123.jpg", text: "Новый вид обучения" },
+  { id: 3, src: "./3.jpg", text: "Новый автопарк" },
 ];
 
 export default function News() {
