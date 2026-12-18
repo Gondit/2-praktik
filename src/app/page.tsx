@@ -25,7 +25,7 @@ export default function Home() {
     <Container className="w-full">
       <div id="courses" className="mt-[100px]">
         <div className="flex justify-center items-center">
-            <h2 className=" text-[40px] uppercase font-semibold lg:text-[48px]">Курсы и цены</h2>
+            <h2 className=" text-[36px] uppercase font-semibold lg:text-[48px]">Курсы и цены</h2>
                
         </div>
       </div>
@@ -45,7 +45,7 @@ export default function Home() {
     </Container>
     <div className="mt-[100px]">
         <div className="flex items-center justify-center">
-          <span className="text-[40px] uppercase font-semibold lg:text-[48px]">Запись</span>
+          <span className="text-[36px] uppercase font-semibold lg:text-[48px]">Запись</span>
         </div>
         <Container className="flex-col flex gap-5 mt-[60px] lg:flex-row">
           <div className="">

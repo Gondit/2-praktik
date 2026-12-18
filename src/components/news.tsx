@@ -25,7 +25,7 @@ export default function News() {
     return  (
     <div id="news" className="mt-[100px]">
         <div className="flex justify-center items-center">
-            <h2 className="uppercase text-[40px]  font-semibold lg:text-[48px]">Новости</h2>
+            <h2 className="uppercase text-[36px]  font-semibold lg:text-[48px]">Новости</h2>
             
         </div>
         <Container className="mt-[60px]">

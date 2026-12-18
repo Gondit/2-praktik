@@ -10,12 +10,12 @@ export const Reviews: React.FC<ReviewsProps> = ({ name, description }) => {
   return (
     <div id="reviews" className="mt-[100px]">
         <div className="items-center flex justify-center">
-            <h2 className="text-[40px] font-semibold uppercase lg:text-[48px]">Отзывы</h2>
+            <h2 className="text-[36px] font-semibold uppercase lg:text-[48px]">Отзывы</h2>
         </div>
         <section className="mt-[60px]">
             <Container className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-6">
                 {ReviewsData.map((item, key) => (
-                <div key={key} className="flex flex-col h-61 bg-blue-500 rounded-3xl p-4">
+                <div key={key} className="flex flex-col h-auto bg-blue-500 rounded-3xl p-4">
                     {item.name && (
                         <p className="text-white text-lg font-medium mb-2.5">
                             {item.name}
