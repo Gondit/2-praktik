@@ -1,8 +1,9 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useState } from "react";
 import { useFormStatus } from "react-dom";
 import { registerUser } from "@/app/actions";
+import { formatPhone } from "./ContactsForm";
 
 function SubmitButton() {
     const { pending } = useFormStatus();
@@ -17,6 +18,7 @@ function SubmitButton() {
 export default function RegistrationForm(){
     const initialState = { success: false, message: "", errors: {} };
     const [state, action] = useActionState(registerUser, initialState);
+    const [phone, setPhone] = useState('');
     return(
         <form action={action}
         className="max-w-lg mx-auto p-6 bg-blue-500 rounded-lg space-y-2">
@@ -33,10 +35,16 @@ export default function RegistrationForm(){
             >
                 Номер телефона
             </label>
-            <input required type="number"
+            <input
+            required
+            type="tel"
             id="phoneNumber"
             name="phoneNumber"
-            className="mt-1 bg-gray-100 block w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-blue-500 focus:border-blue-500"
+            value={phone}
+            onChange={(e) => setPhone(formatPhone(e.target.value))}
+            inputMode="tel"
+            placeholder="+7 (___) ___-__-__"
+            className="mt-1 bg-gray-100 block w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
             {state.errors?.phoneNumber && (
                 <p className="text-red-500 text-xs mt-1">{state.errors.phoneNumber[0]}</p>
