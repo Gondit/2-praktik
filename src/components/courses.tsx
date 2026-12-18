@@ -25,13 +25,13 @@ export const Courses: React.FC<CoursesProps> = ({image,category, price1, price2,
           <span className="text-white text-[24px] lg:text-[32px]">{category}</span>
         </div>
         <div className="">
-          <span className="text-white text-[16px] md:text-[20px] lg:text-[24px]">Цена за теорию - <span className="text-orange-400">{price1}р.</span></span>
+          <span className="text-white text-[16px] md:text-[20px] lg:text-[24px]">Цена за теорию - <span className="text-orange-400 rounded-md bg-white p-1 font-semibold">{price1}р.</span></span>
         </div>
         <div className="">
-          <span className="text-white text-[16px] md:text-[20px] lg:text-[24px]">Цена за практику - <span className="text-orange-400">{price2}р/ч.</span></span>
+          <span className="text-white text-[16px] md:text-[20px] lg:text-[24px]">Цена за практику - <span className="text-orange-400 rounded-md bg-white p-1 font-semibold">{price2}р/ч.</span></span>
         </div>
         <div className="text-center">
-          <span className="text-white text-[16px] md:text-[20px] lg:text-[24px]">{description}</span>
+          <span className="text-white  text-[16px] md:text-[20px] lg:text-[24px]">{description}</span>
         </div>
     </div>
   )
