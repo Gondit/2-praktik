@@ -16,7 +16,7 @@ export function Header({className, children}: HeaderProps) {
       <Container className="flex items-center justify-between gap-2 text-[15px]">
         <Logo/>
         {children}
-        <Link href="#contacts" className=" ml-1 bg-orange-400 text-white uppercase px-7 py-2 rounded-xl text-md duration-200 transition-colors hover:bg-gray-200 hover:text-orange-400 font-semibold text-center lg:px-11">Звонок
+        <Link href="#contacts" className=" ml-1 bg-orange-400 text-white uppercase px-7 py-3 rounded-xl text-md duration-200 transition-colors hover:bg-gray-200 hover:text-orange-400 font-semibold text-center lg:px-11">Звонок
         </Link>
         <MobileMenu />
       </Container>
