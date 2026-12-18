@@ -51,7 +51,7 @@ export default function ContactsForm(){
         )}
         <div className="">
             <label htmlFor="phoneNumber"
-            className="block text-sm font-medium text-gray-600"
+            className="block text-sm font-medium text-white opacity-[0.55]"
             >
                 Номер телефона
             </label>
@@ -72,7 +72,7 @@ export default function ContactsForm(){
             </div>
             <div>
             <label htmlFor="name"
-            className="block text-sm font-medium text-gray-600"
+            className="block text-sm font-medium text-white opacity-[0.55]"
             >
             Имя
             </label>
@@ -87,7 +87,7 @@ export default function ContactsForm(){
             </div>
             <SubmitButton/>
             <div className="">
-                <p className="text-[10px] text-white md:text-[14px]">Нажимая на кнопку, вы соглашаетесь на обработку персональных данных</p>
+                <p className="text-[10px] text-white opacity-[0.55] md:text-[14px]">Нажимая на кнопку, вы соглашаетесь на обработку персональных данных</p>
             </div>
         </form>
     );
