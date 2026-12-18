@@ -43,7 +43,7 @@ export default function Home() {
         ))}
       </div>
     </Container>
-    <div className="mt-[100px]">
+    <div id="record" className="mt-[100px]">
         <div className="flex items-center justify-center">
           <span className="text-[36px] uppercase font-semibold lg:text-[48px]">Запись</span>
         </div>
